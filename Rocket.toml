@@ -1,0 +1,10 @@
+[global]
+profile = "debug"
+address = "127.0.0.1"
+port = 8000
+workers = 1
+secret_key = "4bCd3fGh1jKlMn0pQr2tUvWxYz" # placeholder
+
+[debug]
+
+[release]

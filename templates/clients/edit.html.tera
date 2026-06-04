@@ -1,0 +1,27 @@
+{% extends "layouts/application" %}
+
+{% block title %}
+    Clientes
+{% endblock %}
+
+{% block content %}
+    <div class="container mt-5">
+        <h1 class="mb-4">Editar Cliente</h1>
+        <form action="/clients/{{ client.id }}/edit" method="post">
+            <div class="mb-3">
+                <label for="name" class="form-label">Nome</label>
+                <input type="text" value="{{ client.name }}" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="cpf" class="form-label">CPF</label>
+                <input type="text" value="{{ client.cpf }}" class="form-control" id="cpf" name="cpf" required>
+            </div>
+            {% if error != "" %}
+                <div class="alert alert-danger" role="alert">
+                    {{ error }}
+                </div>
+            {% endif %}
+            <button type="submit" class="btn btn-primary">Salvar</button>
+        </form>
+    </div>
+{% endblock %}
