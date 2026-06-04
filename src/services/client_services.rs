@@ -19,6 +19,6 @@ pub fn create_client(name: String, cpf: String) -> bool {
     true
 }
 
-pub fn remove_by_id(id: u32) -> bool {
+pub fn remove_by_id(_id: u32) -> bool {
     true
 }
